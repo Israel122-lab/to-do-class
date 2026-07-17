@@ -1,0 +1,162 @@
+/* Base App Layout */
+.group {
+  min-height: 100vh;
+  background-color: #f3f4f6; /* Light gray page background */
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* Main Main Header */
+.main-title {
+  text-align: center;
+  font-family: cursive, sans-serif;
+  font-size: 6rem;
+  margin: 20px 0;
+  text-decoration: underline;
+  text-decoration-style: wavy;
+  text-decoration-color: transparent;
+  text-underline-offset: 10px;
+  transition: text-decoration-color 1s ease;
+}
+
+.main-title:hover {
+  text-decoration-color: #000000;
+}
+
+/* Todo Container Card */
+.todo-container {
+  margin: 40px auto;
+  max-width: 600px;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.cursive-font {
+  font-family: cursive, sans-serif;
+}
+
+/* Input Section */
+.input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.task-input {
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  width: 100%;
+  padding-left: 8px;
+  font-size: 1rem;
+}
+
+.add-btn {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border: none;
+  border-radius: 16px;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.2s;
+}
+
+.add-btn:hover {
+  background-color: #1e40af;
+}
+
+/* Todo List Items */
+.todo-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.todo-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+}
+
+.checkbox-input {
+  cursor: pointer;
+  width: 18px;
+  height: 18px;
+}
+
+.edit-input {
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  padding-left: 8px;
+  flex: 1;
+  font-size: 1rem;
+}
+
+.todo-label {
+  font-family: cursive, sans-serif;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* Action Buttons & Icons */
+.todo-actions {
+  display: flex;
+  align-items: center;
+}
+
+.save-btn {
+  background: none;
+  border: none;
+  color: #16a34a;
+  cursor: pointer;
+  font-weight: bold;
+  margin-right: 8px;
+  font-size: 1rem;
+}
+
+.icon-edit {
+  color: #16a34a;
+  font-size: 28px;
+  cursor: pointer;
+  margin-right: 8px;
+}
+
+.icon-delete {
+  color: #dc2626;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* Footer Section */
+.footer-text {
+  text-align: center;
+  font-family: cursive, sans-serif;
+  font-size: 1.5rem;
+  color: #6b7280;
+  margin-top: 40px;
+}
+
+.footer-link {
+  color: #4b5563;
+  text-decoration: none;
+}
+
+.footer-link:hover {
+  text-decoration: underline;
+}
